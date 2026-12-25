@@ -1,11 +1,26 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="Anchr icon"></p>
+
 # Anchr
 
-Eine macOS App, die mitliest, woran man gerade arbeitet, das gegen die aktuelle
-Aufgabe prüft, und bei Abweichung nachfragt, statt einfach zu blocken. Wenn man
-abdriftet, wird die Aufgabe nicht verteidigt, sondern kleiner und konkreter
-gemacht.
+Eine macOS-Menüleisten-App mit einer To-do-Liste. Sie liest über die Bedienungshilfen
+(Accessibility), welche App und welches Fenster vorne sind, prüft das gegen die
+aktuelle Aufgabe und fragt bei Abweichung nach, statt einfach zu blocken. Wenn man
+abdriftet, wird die Aufgabe nicht verteidigt, sondern kleiner und konkreter gemacht.
 
-Sehr früher Stand. Es gibt noch keinen Code.
+Früher V1-Stand: Die App läuft als lokaler Debug-Build. Es gibt noch kein Release.
+
+## Starten
+
+Voraussetzungen: macOS 14 oder neuer, Xcode, ein OpenRouter-API-Key in
+`OPENROUTER_API_KEY` oder in `~/Library/Application Support/Anchr/openrouter-key`.
+Anchr braucht die Freigabe für Bedienungshilfen.
+
+```sh
+scripts/run-app.sh     # baut Anchr.app, legt sie nach /Applications und startet sie
+scripts/test.sh unit   # Tests ohne Bildschirm
+```
+
+## Dokumente
 
 | Dokument | Inhalt |
 |---|---|
